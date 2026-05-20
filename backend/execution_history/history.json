@@ -1,0 +1,62 @@
+[
+    {
+        "id": "c5da2e21",
+        "timestamp": "2026-05-19 17:03:50",
+        "xml_path": "/home/shyammohan/robot-api-framework/reports/output.xml",
+        "log_path": "/home/shyammohan/robot-api-framework/reports/log.html",
+        "report_path": "/home/shyammohan/robot-api-framework/reports/report.html",
+        "total": 6,
+        "passed": 2,
+        "failed": 4
+    },
+    {
+        "id": "e29fa10f",
+        "timestamp": "2026-05-19 17:02:56",
+        "xml_path": "/home/shyammohan/robot-api-framework/reports/output.xml",
+        "log_path": "/home/shyammohan/robot-api-framework/reports/log.html",
+        "report_path": "/home/shyammohan/robot-api-framework/reports/report.html",
+        "total": 6,
+        "passed": 2,
+        "failed": 4
+    },
+    {
+        "id": "c5422288",
+        "timestamp": "2026-05-19 16:49:50",
+        "xml_path": "/home/shyammohan/get_api_automation/reports/output.xml",
+        "log_path": "/home/shyammohan/get_api_automation/reports/log.html",
+        "report_path": "/home/shyammohan/get_api_automation/reports/report.html",
+        "total": 20,
+        "passed": 9,
+        "failed": 11
+    },
+    {
+        "id": "85a3a524",
+        "timestamp": "2026-05-19 16:24:47",
+        "xml_path": "/home/shyammohan/get_api_automation/reports/output.xml",
+        "log_path": "/home/shyammohan/get_api_automation/reports/log.html",
+        "report_path": "/home/shyammohan/get_api_automation/reports/report.html",
+        "total": 20,
+        "passed": 9,
+        "failed": 11
+    },
+    {
+        "id": "8254a880",
+        "timestamp": "2026-05-19 16:12:44",
+        "xml_path": "/home/shyammohan/get_api_automation/reports/output.xml",
+        "log_path": "/home/shyammohan/get_api_automation/reports/log.html",
+        "report_path": "/home/shyammohan/get_api_automation/reports/report.html",
+        "total": 20,
+        "passed": 0,
+        "failed": 20
+    },
+    {
+        "id": "3276d3ab",
+        "timestamp": "2026-05-19 16:12:11",
+        "xml_path": "/home/shyammohan/get_api_automation/reports/output.xml",
+        "log_path": "/home/shyammohan/get_api_automation/reports/log.html",
+        "report_path": "/home/shyammohan/get_api_automation/reports/report.html",
+        "total": 20,
+        "passed": 0,
+        "failed": 20
+    }
+]

@@ -1,0 +1,23 @@
+<robot>
+
+	<suite name="Telecom Suite">
+
+		<test name="Profile Creation">
+			<status status="PASS" elapsed="1.2s"></status>
+		</test>
+
+		<test name="Account Creation">
+			<status status="PASS" elapsed="0.8s"></status>
+		</test>
+
+		<test name="Service Creation">
+			<status status="FAIL" elapsed="2.1s"></status>
+		</test>
+
+		<test name="Subscription Creation">
+			<status status="PASS" elapsed="1.4s"></status>
+		</test>
+
+	</suite>
+
+</robot>
